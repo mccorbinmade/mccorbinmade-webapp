@@ -1,0 +1,7 @@
+Web437 IBM VGA 8x16
+Author: VileR
+Source: The Ultimate Oldschool PC Font Pack v2.2
+https://int10h.org/oldschool-pc-fonts/
+License: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+The font is distributed unmodified. See Oldschool-PC-Fonts-LICENSE.txt.
