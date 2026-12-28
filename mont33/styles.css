@@ -10,8 +10,8 @@ body{overflow-x:hidden}
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .experience{position:relative;isolation:isolate;min-height:480px;height:100svh;overflow:hidden;background:#080808}
 .photo-background{position:absolute;inset:0;z-index:-4;pointer-events:none}
-.photo-background img{display:block;width:100%;height:100%;object-fit:cover;object-position:60% center}
-.experience:before{content:'';position:absolute;inset:0;z-index:-3;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.78),rgba(0,0,0,.12) 22%,transparent 40%),linear-gradient(90deg,rgba(0,0,0,.66),rgba(0,0,0,.36) 42%,transparent 75%)}
+.photo-background img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.experience:before{content:'';position:absolute;inset:0;z-index:-3;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.78),rgba(0,0,0,.12) 22%,transparent 40%),linear-gradient(90deg,rgba(0,0,0,.17),transparent 64%)}
 .ambient{position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 29% 50%,rgba(255,255,255,.06),transparent 56%)}
 #earth{position:absolute;inset:0;width:100%;height:100%;z-index:-1;touch-action:pan-y;mix-blend-mode:screen}
 .header{position:absolute;top:0;left:0;width:100%;padding:43px 4.5%;display:flex;align-items:center;justify-content:space-between;gap:20px;pointer-events:none}

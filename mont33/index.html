@@ -7,13 +7,14 @@
   <meta name="description" content="MONT33 applications.">
   <title>MONT33</title>
   <link rel="icon" href="assets/favicon.svg?v=8238b2c74aa7" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=b02901463fdc">
+  <link rel="stylesheet" href="styles.css?v=bc1be03a69be">
   <script type="module" src="earth.js?v=29bc964a29c6"></script>
 </head>
 <body>
   <main class="experience" aria-label="MONT33 interactive Earth">
     <picture class="photo-background" aria-hidden="true">
-      <img src="assets/cyclist-background.webp" alt="" fetchpriority="high">
+      <source media="(max-aspect-ratio: 1/1)" srcset="assets/snowboard-negative-mobile.webp">
+      <img src="assets/snowboard-negative-desktop.webp" alt="" fetchpriority="high">
     </picture>
     <div class="ambient" aria-hidden="true"></div>
     <canvas id="earth" aria-hidden="true"></canvas>
