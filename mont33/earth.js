@@ -34,10 +34,10 @@ function setupRenderer() {
     glowSprite.width = glowSprite.height = 32;
     const spriteContext = glowSprite.getContext('2d');
     const gradient = spriteContext.createRadialGradient(16, 16, 0, 16, 16, 16);
-    gradient.addColorStop(0, 'rgba(190,231,163,1)');
-    gradient.addColorStop(.18, 'rgba(190,231,163,.75)');
-    gradient.addColorStop(.5, 'rgba(160,210,136,.14)');
-    gradient.addColorStop(1, 'rgba(160,210,136,0)');
+    gradient.addColorStop(0, 'rgba(255,255,255,1)');
+    gradient.addColorStop(.18, 'rgba(255,255,255,.75)');
+    gradient.addColorStop(.5, 'rgba(255,255,255,.14)');
+    gradient.addColorStop(1, 'rgba(255,255,255,0)');
     spriteContext.fillStyle = gradient;
     spriteContext.fillRect(0, 0, 32, 32);
     return;
@@ -174,9 +174,9 @@ function draw(step) {
     screenData[out] = px + offsets[o];
     screenData[out+1] = py + offsets[o+1];
     screenData[out+2] = (land ? 3.5 + seed * 1.5 : halo ? 2.5 + seed : 2 + seed) * Math.max(.5, radius/340) * perspective;
-    screenData[out+3] = land ? .62 + front * .11 : .48;
-    screenData[out+4] = land ? .77 + front * .12 : .64;
-    screenData[out+5] = land ? .59 + front * .02 : .42;
+    screenData[out+3] = 1;
+    screenData[out+4] = 1;
+    screenData[out+5] = 1;
     screenData[out+6] = alpha;
     visible++;
   }
